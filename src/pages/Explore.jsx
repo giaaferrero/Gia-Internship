@@ -1,5 +1,6 @@
 import React from "react";
 import ExploreItems from "../components/explore/ExploreItems";
+import subheader from "../images/subheader.jpg";
 
 const Explore = () => {
   return (
@@ -8,8 +9,7 @@ const Explore = () => {
         id="subheader"
         className="text-light"
         style={{
-          backgroundImage:
-            "url('https://nft-marketplacee.web.app/img/background/subheader.jpg')",
+          backgroundImage: `url(${subheader})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",

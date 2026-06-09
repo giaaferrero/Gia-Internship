@@ -3,7 +3,7 @@ import EthImage from "../images/ethereum.svg";
 import { Link, useParams } from "react-router-dom";
 
 const ItemDetails = () => {
-  const { type, id } = useParams();
+  const { type, id, authorId: routeAuthorId } = useParams();
   const [item, setItem] = useState(null);
   const [loading, setLoading] = useState(true);
 
@@ -14,6 +14,40 @@ const ItemDetails = () => {
       setLoading(true);
 
       try {
+        if (routeAuthorId) {
+  const response = await fetch(
+    `https://us-central1-nft-cloud-functions.cloudfunctions.net/authors?author=${routeAuthorId}`
+  );
+
+  const data = await response.json();
+  const authorData = Array.isArray(data) ? data[0] : data;
+
+  const selectedItem = authorData.nftCollection.find(
+  (nft) =>
+    String(nft.nftId) === String(id) ||
+    String(nft.id) === String(id)
+);
+
+if (!selectedItem) {
+  console.log("AUTHOR NFT NOT FOUND:", {
+    clickedId: id,
+    authorNfts: authorData.nftCollection,
+  });
+  setItem(null);
+  setLoading(false);
+  return;
+}
+
+  setItem({
+  ...selectedItem,
+  id: selectedItem.nftId || selectedItem.id,
+  authorImage: authorData.authorImage,
+  authorId: routeAuthorId,
+});
+
+  setLoading(false);
+  return;
+}
         let url = "";
 
         if (type === "new") {
@@ -43,8 +77,8 @@ const ItemDetails = () => {
       }
     };
 
-    fetchItem();
-  }, [type, id]);
+   fetchItem();
+}, [type, id, routeAuthorId]);
 
   if (loading) {
     return (

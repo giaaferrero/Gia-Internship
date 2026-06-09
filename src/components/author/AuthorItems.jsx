@@ -227,7 +227,7 @@ const Author = () => {
                         </div>
                       </div>
 
-                      <Link to={`/item-details/hot/${nft.nftId || nft.id}`}>
+                      <Link to={`/item-details/author/${id}/${nft.nftId || nft.id}`}>
                         <img
                           src={nft.nftImage}
                           className="lazy nft__item_preview"
@@ -237,7 +237,7 @@ const Author = () => {
                     </div>
 
                     <div className="nft__item_info">
-                      <Link to={`/item-details/hot/${nft.nftId || nft.id}`}>
+                      <Link to={`/item-details/author/${id}/${nft.nftId || nft.id}`}>
                         <h4>{nft.title}</h4>
                       </Link>
                       <div className="nft__item_price">{nft.price} ETH</div>

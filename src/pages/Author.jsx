@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import authorBanner from "../images/author_banner.jpg";
 
 const Author = () => {
   const { id } = useParams();
@@ -50,8 +51,7 @@ const Author = () => {
         <section
           style={{
             minHeight: "360px",
-            backgroundImage:
-              "url('https://nft-marketplacee.web.app/static/media/profile_banner.44cde9e5.jpg')",
+            backgroundImage: `url(${authorBanner})`,
             backgroundSize: "cover",
             backgroundPosition: "center",
             backgroundRepeat: "no-repeat",
@@ -184,8 +184,7 @@ const Author = () => {
       <section
         style={{
           minHeight: "360px",
-          backgroundImage:
-            "url('https://nft-marketplacee.web.app/static/media/profile_banner.44cde9e5.jpg')",
+          backgroundImage: `url(${authorBanner})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
@@ -367,7 +366,7 @@ const Author = () => {
                     </Link>
 
                     <div style={{ paddingTop: "28px" }}>
-                      <Link to={`/item-details/hot/${nft.nftId || nft.id}`}>
+                      <Link to={`/item-details/author/${id}/${nft.nftId || nft.id}`}>
                         <img
                           src={nft.nftImage}
                           alt={nft.title}
@@ -383,8 +382,7 @@ const Author = () => {
                   </div>
 
                   <div>
-                    <Link
-                      to={`/item-details/hot/${nft.nftId || nft.id}`}
+                    <Link to={`/item-details/author/${id}/${nft.nftId || nft.id}`}
                       style={{
                         textDecoration: "none",
                         color: "#111",

@@ -21,7 +21,8 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/explore" element={<Explore />} />
         <Route path="/author/:id" element={<Author />} />
-        <Route path="/item-details/:type/:id" element={<ItemDetails />} />
+        <Route path="/item-details/author/:authorId/:id" element={<ItemDetails />} />
+<Route path="/item-details/:type/:id" element={<ItemDetails />} />
       </Routes>
       <Footer />
     </Router>
