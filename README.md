@@ -11,7 +11,7 @@ This project demonstrates frontend engineering, REST API integration, dynamic da
 
 ## 🚀 Live Demo
 
-[View Live Application](https://giaaferrero.github.io/Gia-Internship/)
+[View Live Application](https://https://gia-internship.vercel.app/)
 
 ## ✨ Key Features
 
