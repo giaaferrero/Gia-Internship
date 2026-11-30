@@ -1,70 +1,163 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# 🎨 NFT Marketplace
 
-## Available Scripts
+## 📖 Project Overview
 
-In the project directory, you can run:
+NFT Marketplace is a responsive web application developed as part of a Frontend Engineering internship through Frontend Simplified (now Simplified.org).
 
-### `npm start`
+The platform allows users to explore digital assets, browse NFT collections, view detailed item information, and interact with creator profiles through a modern and intuitive interface.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+This project demonstrates frontend engineering, REST API integration, dynamic data rendering, responsive design, and component-based architecture.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🚀 Live Demo
 
-### `npm test`
+[View Live Application](https://giaaferrero.github.io/Gia-Internship/)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## ✨ Key Features
 
-### `npm run build`
+- **Hot Collections** – Browse featured NFT collections through an interactive carousel.
+- **New Items** – Discover dynamically rendered digital assets.
+- **Explore Marketplace** – Browse available NFTs through an organized marketplace interface.
+- **Item Details** – View detailed information about individual digital assets.
+- **Creator Profiles** – Explore author information and follow or unfollow creators.
+- **API Integration** – Retrieve and display dynamic marketplace data.
+- **Loading Skeletons** – Provide visual feedback while data is being retrieved.
+- **Scroll Animations** – Enhance the browsing experience with interactive animations.
+- **Responsive Design** – Support desktop, tablet, and mobile devices.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🛠️ Technologies Used
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- React Router
+- React Slick
+- REST APIs
+- Create React App
+- Node.js
+- npm
+- Git & GitHub
+- GitHub Pages
+- Vercel
+- Visual Studio Code
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## ⚙️ Getting Started
 
-### `npm run eject`
+### Prerequisites
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- Node.js v24 (LTS recommended, subject to dependency compatibility)
+- npm
+- Git
+- Visual Studio Code (recommended)
+- Node Version Manager (NVM, optional)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Node.js Setup
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Check your current Node.js version:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+node -v
+```
 
-## Learn More
+If using NVM, install and switch to Node.js 24:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+nvm install 24
+nvm use 24
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Verify your Node.js and npm versions:
 
-### Code Splitting
+```bash
+node -v
+npm -v
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Installation
 
-### Analyzing the Bundle Size
+1. Clone the repository:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+   ```bash
+   git clone https://github.com/giaaferrero/Gia-Internship.git
+   ```
 
-### Making a Progressive Web App
+2. Navigate to the project directory:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+   ```bash
+   cd Gia-Internship
+   ```
 
-### Advanced Configuration
+3. Install dependencies:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+   ```bash
+   npm install
+   ```
 
-### Deployment
+4. Start the development server:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+   ```bash
+   npm start
+   ```
 
-### `npm run build` fails to minify
+5. Open http://localhost:3000 in your browser.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Production Build
+
+To create a production-ready build:
+
+```bash
+npm run build
+```
+
+## 📁 Project Structure
+
+    Gia-Internship/
+    ├── public/
+    ├── src/
+    ├── package.json
+    ├── package-lock.json
+    ├── image-credits.txt
+    ├── .gitignore
+    └── README.md
+
+## 🧠 Technical Highlights
+
+- Developed reusable React components to improve code maintainability.
+- Integrated REST APIs to retrieve and display dynamic NFT marketplace data.
+- Implemented dynamic routing for individual NFT items and creator profiles.
+- Created interactive carousels to showcase featured collections.
+- Implemented loading skeletons to improve perceived application performance.
+- Added scroll animations and interactive UI elements.
+- Managed application state using React Hooks.
+- Improved mobile responsiveness across marketplace sections.
+- Utilized Git feature branches and pull requests to manage development workflows.
+- Deployed the application using GitHub Pages and Vercel.
+
+## 🎯 What I Learned
+
+Through this internship project, I strengthened my understanding of:
+
+- Component-based architecture
+- REST API integration
+- Asynchronous data fetching
+- Dynamic routing and navigation
+- React state management
+- Responsive UI development
+- Performance optimization
+- Interactive animations
+- Git branching and version control
+- Debugging and troubleshooting
+- Production deployment
+
+## 🙏 Acknowledgments
+
+This project was developed using a starter repository provided through the Frontend Simplified internship program. Original starter code and image credits are retained in the repository.
+
+## 👩‍💻 Author
+
+**Gia Ferrero-Owen**
+
+Frontend Developer
+
+[GitHub Profile](https://github.com/giaaferrero)
